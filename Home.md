@@ -1,3 +1,9 @@
-** MON PORTEFOLIO **
+**M O N P O R T F O L I O**
+***
 
-[Acceuil](https://angeliquerbt.github.io/angeliquerbt/)
+
+[Acceuil](./index.md) 
+***
+
+**BONJOUR ET BIENVENUE !**
+Je suis Angélique Robert, étudiant de 21 ans en première année de Master Rédacteur / Traducteur à l'UBO de Brest.
